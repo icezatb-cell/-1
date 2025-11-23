@@ -1,0 +1,131 @@
+/* --- 2. ส่วนเนื้อหาตรงกลาง (กล่องคอมเมนต์) --- */
+        .main-content {
+            flex: 1; /* ดัน Footer ลงไป */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .form-container {
+            background-color: #fff;
+            width: 100%;
+            max-width: 600px; /* ขยายให้กว้างขึ้นหน่อยสำหรับคอมเมนต์ */
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #007bff;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input, 
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            font-family: 'Sarabun', sans-serif;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px; /* สูงขึ้นเพื่อให้พิมพ์คอมเมนต์ได้เยอะ */
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 15px;
+            background-color: #28a745; /* เปลี่ยนเป็นสีเขียว สื่อถึงการส่งข้อมูลสำเร็จ */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: #218838;
+        }
+
+        /* --- 3. ส่วน Footer (ช่องทางการติดต่อ) --- */
+        footer {
+            background-color: #e0e0e0;
+            padding: 30px 50px;
+            font-size: 14px;
+            
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* ฝั่งซ้าย */
+        .contact-left h4 {
+            margin-top: 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .contact-left p {
+            margin: 5px 0;
+        }
+
+        /* ฝั่งขวา (Map & Address) */
+        .contact-right {
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        /* ปุ่ม Map */
+        .btn-map {
+            display: inline-flex;
+            align-items: center;
+            background-color: #a52a2a; /* สีแดงเลือดหมู */
+            color: white;
+            text-decoration: none;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .dot-blue {
+            width: 12px;
+            height: 12px;
+            background-color: blue;
+            border: 2px solid white;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .address-text p {
+            margin: 2px 0;
+            color: #555;
+        }
+
+footer {
+    margin-top: auto; 
+}

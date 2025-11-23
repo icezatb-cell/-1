@@ -1,0 +1,43 @@
+.navbar {
+            /* สไตล์ของแถบนำทาง (Navbar) */
+            background-color: #30833c; /* สีน้ำเงิน */
+            color: white;
+            padding: 0 15px;
+            height: 50px; 
+            display: flex;
+            align-items: center; 
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* *** สไตล์สำหรับปุ่มย้อนกลับแบบสี่เหลี่ยม/บล็อก *** */
+        .back-text-button {
+            /* ปรับขนาดให้เป็นสี่เหลี่ยมผืนผ้าที่พอดีกับข้อความ */
+            width: 70px; /* ปรับความกว้างให้พอดีกับข้อความ "ย้อนกลับ" */
+            height: 40px;
+            
+            background-color: transparent;
+            color: white;
+            border: 1px solid white; 
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px; /* ปรับขนาดตัวอักษร */
+            font-weight: 500;
+            
+            /* จัดข้อความให้อยู่กึ่งกลางเป๊ะ */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            transition: background-color 0.2s;
+            margin-right: 15px;
+        }
+
+        .back-text-button:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .navbar-title {
+            /* สไตล์สำหรับข้อความหัวข้อ Navbar */
+            font-size: 18px;
+            font-weight: 500;
+        }

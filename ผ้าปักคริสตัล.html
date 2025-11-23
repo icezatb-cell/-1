@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Title</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ย้อนกลับ.css">
+
+    <style>
+        /* CSS ส่วนเนื้อหาจัดใหม่ (ไม่เกี่ยวกับปุ่มย้อนกลับ) */
+        body {
+            background-color: #ffffff;
+        }
+
+        /* กำหนดสีเขียวที่แถบเมนูข้างบน ตามที่เคยขอ */
+        header .navbar {
+            background-color: #28a745; 
+            padding: 10px 20px;
+        }
+
+        /* ส่วนเนื้อหาหลัก จัดวางให้สวยงาม ไม่มีกรอบ */
+        .content-container {
+            max-width: 800px; /* จำกัดความกว้างให้อ่านง่าย */
+            margin: 0 auto;   /* จัดกึ่งกลางหน้าจอ */
+            padding: 40px 20px;
+        }
+
+        .content-title {
+            font-weight: bold;
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .content-date {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        .content-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px; /* มุมมนนิดหน่อย */
+            margin-bottom: 30px;
+            object-fit: cover;
+        }
+
+        .content-body {
+            font-size: 1.1rem;
+            line-height: 1.8; /* เว้นบรรทัดให้อ่านสบาย */
+            color: #444;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <button 
+                class="back-text-button" 
+                onclick="history.back()" 
+                title="ย้อนกลับ"
+            >
+                ย้อนกลับ
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-container">
+            
+            <img src="image/1437899156-p1-o.jpg" alt="รูปภาพประกอบ" class="content-image">
+
+            <h1 class="content-title">ผ้าปักคริสตัลคืออะไร?</h1>
+            <p class="content-date">โพสต์เมื่อ: 24 ส.ค. 2025</p>
+
+            <div class="content-body">
+                <p>
+                  ผ้าปักคริสตัล คือผ้าที่ตกแต่งด้วยคริสตัล ลูกปัด หรือเม็ดเพชรเทียม โดยใช้การปักติดทีละเม็ด ทำให้ผ้ามีความแวววาว 
+                  หรูหรา และโดดเด่นกว่าผ้าธรรมดา เหมาะสำหรับงานแฟชั่นและงานพรีเมียม
+                </p>
+
+                <h4 style="margin-top: 30px; font-weight: bold;">จุดเด่นของผ้าปักคริสตัล</h4>
+                <ul>
+                    <li>ความสวยงามระดับหรู ดูมีมิติและความเงางาม</li>
+                    <li>งานแฮนด์เมดละเอียด ประณีต</li>
+                    <li>เพิ่มมูลค่าให้สินค้า เช่น กระเป๋า เสื้อผ้า ผ้าคลุมไหล่</li>
+                     <li>เหมาะสำหรับงานออกงาน งานแต่ง หรืองานแฟชั่นดีไซน์</li>
+                </ul>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+</html>
